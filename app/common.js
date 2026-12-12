@@ -2,6 +2,9 @@
 (function (root) {
   const MARKETS = [
     { id: "tsla", name: "Tesla", ticker: "TSLA", region: "Stocks", stock: true, close: "Nasdaq 16:00 New York" },
+    { id: "msft", name: "Microsoft", ticker: "MSFT", region: "Stocks", stock: true, close: "Nasdaq 16:00 New York" },
+    { id: "sndk", name: "Sandisk", ticker: "SNDK", region: "Stocks", stock: true, close: "Nasdaq 16:00 New York" },
+    { id: "spxc", name: "SPX Technologies", ticker: "SPXC", region: "Stocks", stock: true, close: "NYSE 16:00 New York" },
     { id: "nvda", name: "Nvidia", ticker: "NVDA", region: "Stocks", stock: true, close: "Nasdaq 16:00 New York" },
     { id: "aapl", name: "Apple", ticker: "AAPL", region: "Stocks", stock: true, close: "Nasdaq 16:00 New York" },
     { id: "amzn", name: "Amazon", ticker: "AMZN", region: "Stocks", stock: true, close: "Nasdaq 16:00 New York" },

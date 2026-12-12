@@ -202,6 +202,66 @@
       "verifiedThrough": "2026-12-31"
     },
     {
+      "id": "msft",
+      "name": "Microsoft (MSFT)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "sndk",
+      "name": "Sandisk (SNDK)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "spxc",
+      "name": "SPX Technologies (SPXC)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
       "id": "nikkei-225",
       "name": "Nikkei 225",
       "region": "Asia",

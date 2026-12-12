@@ -101,8 +101,8 @@ describe("Service: scheduler", () => {
     const { alerts, sch } = make(s);
     const created = await sch.tick(await chainNow());
     const verified = ALL.filter((m) => m.verifiedThrough).map((m) => m.id).sort();
-    expect(created.map((c) => c.market).sort()).to.deep.equal(verified); // Nasdaq-100 and the ten Nasdaq-listed stocks
-    expect(verified).to.include("nasdaq-100"); expect(verified.length).to.equal(11);
+    expect(created.map((c) => c.market).sort()).to.deep.equal(verified); // Nasdaq-100 and the thirteen listed stocks
+    expect(verified).to.include("nasdaq-100"); expect(verified.length).to.equal(14);
     const nasdaqRound = created.find((c) => c.market === "nasdaq-100").roundId;
     const [, lock, stop, close] = await s.pool.roundInfo(nasdaqRound);
     expect(new Date(Number(lock) * 1000).toISOString()).to.equal("2026-12-10T20:55:00.000Z"); // today's close minus 5 min

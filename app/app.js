@@ -133,12 +133,12 @@
       const mine = r.mine[0] + r.mine[1];
       body = `${tugHtml(r)}
         <div class="acts"><button class="btn up" data-act="stake" data-round="${r.id}" data-side="0">UP <span class="num">${times(mUp)}</span></button><button class="btn down" data-act="stake" data-round="${r.id}" data-side="1">DOWN <span class="num">${times(mDn)}</span></button></div>`;
-      foot = `<span>Settles on the ${m.ticker ? "Nasdaq close, 16:00 New York" : esc(m.close) + " close"}</span>${mine ? `<span class="mine">You have ${usd(mine, 0)} in</span>` : ""}`;
+      foot = `<span>Settles on the ${m.ticker ? "US close, 16:00 New York" : esc(m.close) + " close"}</span>${mine ? `<span class="mine">You have ${usd(mine, 0)} in</span>` : ""}`;
     } else body = `<div class="empty" style="margin-top:14px">The next round opens right after the current one locks.</div>`;
     const p = ms.pending[0];
     const sec = p ? `<div class="foot"><span>Previous round: ${statusPill(p).replace('class="pill', 'class="pill')} </span><a href="#board" class="mine" style="text-decoration:none">${S.snap.offers.filter((o) => ms.pending.some((x) => x.id === o.roundId)).length} on the Board</a></div>`
       : ms.last ? `<div class="foot"><span>Last result</span>${statusPill(ms.last)}</div>` : "";
-    return `<article class="card mk"><header><div><h3>${esc(m.name)}</h3><div class="sub">${m.ticker ? `<span class="mono">$${esc(m.ticker)}</span> · Nasdaq close` : `${esc(m.region)} · ${esc(m.close)}`}</div></div>${r ? statusPill(r) : ""}</header>${body}${foot ? `<div class="foot">${foot}</div>` : ""}${sec}</article>`;
+    return `<article class="card mk"><header><div><h3>${esc(m.name)}</h3><div class="sub">${m.ticker ? `<span class="mono">$${esc(m.ticker)}</span> · ${esc(m.close.split(" ")[0])} close` : `${esc(m.region)} · ${esc(m.close)}`}</div></div>${r ? statusPill(r) : ""}</header>${body}${foot ? `<div class="foot">${foot}</div>` : ""}${sec}</article>`;
   }
   function viewMarkets() {
     const seen = store.get("grid.howto", "") === "1";
@@ -150,7 +150,7 @@
     return `<div class="pagehead"><div><h1>Markets</h1><p>Call tomorrow\'s close on a stock, index or commodity. One round per market. Entries lock 5 minutes before the previous close, so nobody has seen the move they are calling.</p></div></div>
       ${how}
       <div class="chips" role="group" aria-label="Filter by region" style="margin-bottom:14px">${["All", ...G.REGIONS].map((r) => `<button class="fchip" aria-pressed="${S.region === r}" data-act="region" data-region="${esc(r)}">${esc(r)}</button>`).join("")}</div>
-      ${S.region === "Stocks" ? `<p class="note" style="margin:0 0 12px">Stock rounds settle on the official Nasdaq closing price of the stock. Grid does not trade shares and is not affiliated with these companies. Nothing here is investment advice.</p>` : ""}
+      ${S.region === "Stocks" ? `<p class="note" style="margin:0 0 12px">Stock rounds settle on the official US closing price of the stock. Grid does not trade shares and is not affiliated with these companies. Nothing here is investment advice.</p>` : ""}
       <div class="grid">${list.map(marketCard).join("")}</div>`;
   }
 

@@ -14,7 +14,7 @@ Built for Base *Stocks Maxxing Season* (track: Meme and Community Economies).
 |---|---|
 | `contracts/` | `GridPool`, `OfferBoard`, `Settlement`, `MemeFactory`, `MemeCurve`, `Blocklist`, `MockUSDC` (Solidity 0.8.24, OpenZeppelin 5) |
 | `service/` | Scheduler (opens one round per market, calendar-aware) and reporter (report, attest, challenge, finalize) |
-| `service/markets.json` | 21 markets: 10 Nasdaq stocks (TSLA, NVDA, AAPL, AMZN, GOOGL, META, COIN, MSTR, HOOD, PLTR) plus regional indexes, Gold, Brent, Copper, Silver |
+| `service/markets.json` | 24 markets: 13 US stocks (TSLA, NVDA, AAPL, AMZN, GOOGL, META, MSFT, SNDK, SPXC, COIN, MSTR, HOOD, PLTR) plus regional indexes, Gold, Brent, Copper, Silver |
 | `app/` | Static frontend (no build step). Demo mode works offline; testnet mode uses your wallet |
 | `scripts/` | `deploy-base-sepolia.js`, `deploy-local.js` |
 | `test/` | 152 tests incl. an end-to-end run of the app's live adapter against the real contracts |
