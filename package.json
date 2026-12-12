@@ -1,0 +1,23 @@
+{
+  "name": "grid",
+  "version": "0.1.0",
+  "description": "Grid: call UP or DOWN on the next close of an index, commodity or stock. Meme pools on a bonding curve. Base.",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy-base-sepolia.js --network baseSepolia",
+    "deploy:local": "hardhat run scripts/deploy-local.js --network localhost",
+    "serve": "npx --yes http-server app -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.1.4",
+    "@openzeppelin/contracts": "^5.1.0",
+    "chai": "^4.5.0",
+    "ethers": "^6.17.0",
+    "hardhat": "^2.22.17",
+    "mocha": "^12.0.3",
+    "solc": "^0.8.24"
+  }
+}

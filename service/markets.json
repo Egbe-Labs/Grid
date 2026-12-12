@@ -1,0 +1,395 @@
+{
+  "_note": "Launch markets. Close times are LOCAL exchange or fixing times and are placeholders until confirmed with the data supplier. A market is only scheduled while its calendar is verified (verifiedThrough). Only Nasdaq-100 is verified so far. The ten stock markets are Nasdaq-listed and follow the verified Nasdaq calendar; they settle on the official Nasdaq closing price of the underlying stock.",
+  "markets": [
+    {
+      "id": "tsla",
+      "name": "Tesla (TSLA)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia (NVDA)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "aapl",
+      "name": "Apple (AAPL)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "amzn",
+      "name": "Amazon (AMZN)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "googl",
+      "name": "Alphabet (GOOGL)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "meta",
+      "name": "Meta Platforms (META)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase (COIN)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy (MSTR)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood (HOOD)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "pltr",
+      "name": "Palantir (PLTR)",
+      "region": "Stocks",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    },
+    {
+      "id": "nikkei-225",
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "tz": "Asia/Tokyo",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "15:30",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "tasi",
+      "name": "TASI",
+      "region": "Middle East",
+      "tz": "Asia/Riyadh",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "close": "15:00",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "region": "Commodity",
+      "tz": "Europe/London",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "12:00",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "region": "Commodity",
+      "tz": "Europe/London",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "12:30",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "ngx-all-share",
+      "name": "NGX All-Share",
+      "region": "Africa",
+      "tz": "Africa/Lagos",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "region": "Commodity",
+      "tz": "Europe/London",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "15:00",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "ftse-100",
+      "name": "FTSE 100",
+      "region": "UK",
+      "tz": "Europe/London",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:30",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "euro-stoxx-50",
+      "name": "EURO STOXX 50",
+      "region": "Europe",
+      "tz": "Europe/Paris",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "17:30",
+      "leadMinutes": 5,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "brent",
+      "name": "Brent crude",
+      "region": "Commodity",
+      "tz": "Europe/London",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "19:30",
+      "leadMinutes": 10,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "South America",
+      "tz": "America/Sao_Paulo",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "18:00",
+      "leadMinutes": 10,
+      "holidays": {},
+      "verifiedThrough": null
+    },
+    {
+      "id": "nasdaq-100",
+      "name": "Nasdaq-100",
+      "region": "US",
+      "tz": "America/New_York",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "close": "16:00",
+      "leadMinutes": 5,
+      "holidays": {
+        "2026-12-24": "13:00",
+        "2026-12-25": null
+      },
+      "verifiedThrough": "2026-12-31"
+    }
+  ]
+}
