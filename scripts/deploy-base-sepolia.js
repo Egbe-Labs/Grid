@@ -16,6 +16,7 @@ async function main() {
   const [deployer] = await ethers.getSigners();
   if (!deployer) throw new Error("No deployer account. Set PRIVATE_KEY.");
   const env = process.env;
+  const startBlock = await ethers.provider.getBlockNumber(); // the scheduler only needs logs from this deploy
   const out = { network: network.name, chainId: Number((await ethers.provider.getNetwork()).chainId), deployer: deployer.address };
   const dep = async (name, ...args) => { const c = await (await ethers.getContractFactory(name)).deploy(...args); await c.waitForDeployment(); console.log(name, await c.getAddress()); return c; };
   const treasury = env.TREASURY || deployer.address;
@@ -59,7 +60,7 @@ async function main() {
 
   // first rounds for every market whose calendar is verified, then a few demo memes
   const alerts = new Alerts({ log: (m) => console.log(m) });
-  const sch = new Scheduler({ pool, markets, alerts, opts: { requireSeed: false } });
+  const sch = new Scheduler({ pool, markets, alerts, opts: { requireSeed: false, fromBlock: startBlock } });
   const latest = await ethers.provider.getBlock("latest");
   const created = await sch.tick(Number(latest.timestamp));
   console.log(`Opened ${created.length} rounds.`);

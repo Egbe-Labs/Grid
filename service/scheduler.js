@@ -33,7 +33,14 @@ class Scheduler {
   }
 
   async existing() {
-    const ev = await this.pool.queryFilter(this.pool.filters.RoundCreated(), this.opts.fromBlock);
+    // Public RPCs cap eth_getLogs ranges (Base Sepolia: 200 blocks), so scan in small chunks from fromBlock.
+    const filter = this.pool.filters.RoundCreated();
+    const latest = await (this.pool.runner.provider || this.pool.runner).getBlockNumber();
+    const step = this.opts.logChunk || 100;
+    const ev = [];
+    for (let from = this.opts.fromBlock || 0; from <= latest; from += step) {
+      ev.push(...(await this.pool.queryFilter(filter, from, Math.min(from + step - 1, latest))));
+    }
     const set = new Set();
     for (const e of ev) set.add(`${e.args.market}:${Number(e.args.closeTime)}`);
     return set;
