@@ -1,0 +1,26 @@
+{
+  "network": "baseSepolia",
+  "chainId": 84532,
+  "deployer": "0x5de5f5fEA5Af07d799A9EB41f436cdf79ccfa133",
+  "usdc": "0xDCa2131155578fcaFd85c89C7524c9Df96214bED",
+  "mockUsdc": true,
+  "eligibility": "0xE217226b46aaeb350c134473Ee854c0F42911CB9",
+  "pool": "0xFc53F0e6D3755a4Ca79aB0870E3d6f26B07f25bd",
+  "board": "0x28ce3736aC63ED44841285066FbE20018025cf1D",
+  "factory": "0xBd71C453C5b5a9E15411B29d2498DA119cEC2033",
+  "settlement": "0x9debA50E30b73F8eb16f590c39D4eA09ad85707d",
+  "signers": [
+    "0xC34b276f1ef958f5ebE30A8777b2238CCc0C6561",
+    "0x145520Ef87fE0757c5f6fb55Ead2a146F5CE9461",
+    "0x69113E8f5E4829606640A6b0BB87873B80715507",
+    "0x3B30741335435A72cc53077bC1bC009765aAf5F3",
+    "0x1475Cd12ED13664b5f6aA219E8377928606C6740"
+  ],
+  "reporters": [],
+  "roundsOpened": 14,
+  "memes": [
+    "Tesla Bulls",
+    "Nvidia Diamond Hands",
+    "Coin Flip Bears"
+  ]
+}

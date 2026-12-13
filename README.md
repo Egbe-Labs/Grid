@@ -57,7 +57,21 @@ The app appends an [ERC-8021](https://docs.base.org/) attribution suffix to ever
 - Meme price = 0.0001 + 4e-8 x sold (1M tokens, about 20,100 USDC to buy all). 1% trade fee split creator/Grid. Sells are never blocked.
 - Position tokens transfer only through the Offer Board at launch (1% seller fee). Open transfers are a one-way switch, off until regulation and mechanics permit.
 - Settlement hardening: bonded reporter, continuity check, large-move guard, dual-source attestation, 2h challenge, 3h attest window, 3-of-5 signer vote with veto, slashing, 48h signer-change timelock, and a 48h refund backstop.
+## Deployed on Base Sepolia (chain ID 84532)
 
+| Contract | Address |
+|---|---|
+| GridPool | [0xFc53F0e6D3755a4Ca79aB0870E3d6f26B07f25bd](https://sepolia.basescan.org/address/0xFc53F0e6D3755a4Ca79aB0870E3d6f26B07f25bd) |
+| OfferBoard | [0x28ce3736aC63ED44841285066FbE20018025cf1D](https://sepolia.basescan.org/address/0x28ce3736aC63ED44841285066FbE20018025cf1D) |
+| MemeFactory | [0xBd71C453C5b5a9E15411B29d2498DA119cEC2033](https://sepolia.basescan.org/address/0xBd71C453C5b5a9E15411B29d2498DA119cEC2033) |
+| Settlement | [0x9debA50E30b73F8eb16f590c39D4eA09ad85707d](https://sepolia.basescan.org/address/0x9debA50E30b73F8eb16f590c39D4eA09ad85707d) |
+| Test USDC (mock) | [0xDCa2131155578fcaFd85c89C7524c9Df96214bED](https://sepolia.basescan.org/address/0xDCa2131155578fcaFd85c89C7524c9Df96214bED) |
+| Blocklist | [0xE217226b46aaeb350c134473Ee854c0F42911CB9](https://sepolia.basescan.org/address/0xE217226b46aaeb350c134473Ee854c0F42911CB9) |
+
+14 rounds are open (13 US stocks plus Nasdaq-100). Demo memes: Tesla Bulls, Nvidia Diamond Hands, Coin Flip Bears.
+
+**Builder Code:** `bc_ua4wt0vl` (ERC-8021). Example stake carrying it, 10 USDC on UP backing a meme:
+[0x8a98867ddc7d69dd35ffd72c2cf8bebca731512c039bdf172023f245d836bd64](https://sepolia.basescan.org/tx/0x8a98867ddc7d69dd35ffd72c2cf8bebca731512c039bdf172023f245d836bd64). The transaction input data ends with the code and the `8021…` marker.
 ## Known gaps
 
 - Tokenized-stock tokens (the `...c` assets on Base mainnet) are not integrated yet; stock markets track the underlying close. Planned: token links and a Chainlink tokenized-equity feed as an onchain second source.

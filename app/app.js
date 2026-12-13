@@ -49,6 +49,18 @@
   const memeById = (id) => (S.snap ? S.snap.memes.find((m) => m.id === id) : null);
 
   // ---------- backend, wallet, mode ----------
+  // The deployed contracts live on Base Sepolia (84532). Switch the wallet there, or add the network, before any call.
+  async function ensureBaseSepolia(provider) {
+    const want = 84532, hex = "0x14a34";
+    if (Number((await provider.getNetwork()).chainId) === want) return;
+    try { await window.ethereum.request({ method: "wallet_switchEthereumChain", params: [{ chainId: hex }] }); }
+    catch (e) {
+      if (e && (e.code === 4902 || (e.data && e.data.originalError && e.data.originalError.code === 4902))) {
+        await window.ethereum.request({ method: "wallet_addEthereumChain", params: [{ chainId: hex, chainName: "Base Sepolia", nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 }, rpcUrls: ["https://sepolia.base.org"], blockExplorerUrls: ["https://sepolia.basescan.org"] }] });
+      } else throw new Error("Switch your wallet to Base Sepolia (chain ID 84532) and try again.");
+    }
+    if (Number((await new window.ethers.BrowserProvider(window.ethereum).getNetwork()).chainId) !== want) throw new Error("Switch your wallet to Base Sepolia (chain ID 84532) and try again.");
+  }
   async function setMode(mode) {
     if (mode === "live") {
       const c = S.cfg;
@@ -57,6 +69,7 @@
       try {
         const provider = new window.ethers.BrowserProvider(window.ethereum);
         await provider.send("eth_requestAccounts", []);
+        await ensureBaseSepolia(provider);
         const signer = await provider.getSigner();
         B = window.GridLive.create({ signer, provider, addresses: c, builderCode: c.builderCode || "" });
         await B.init();
