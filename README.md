@@ -77,7 +77,8 @@ The app appends an [ERC-8021](https://docs.base.org/) attribution suffix to ever
 - Tokenized-stock tokens (the `...c` assets on Base mainnet) are not integrated yet; stock markets track the underlying close. Planned: token links and a Chainlink tokenized-equity feed as an onchain second source.
 - Price sources in `service/sources.js` are mock/HTTP placeholders. No live feed is wired.
 - Only the Nasdaq calendar is verified; other markets fail closed in the scheduler.
-
+## Live app
+https://egbe-labs.github.io/Grid/ (GitHub Pages). Demo mode works with no wallet. For testnet mode, use a wallet on Base Sepolia, switch the pill at the top right to Testnet, connect, tap the faucet for test USDC, then stake. The Base Sepolia addresses above are preloaded.
 ## License
 
 MIT

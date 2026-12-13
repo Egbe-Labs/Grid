@@ -6,7 +6,9 @@
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch (_) { return d; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (_) {} } };
 
   const S = { view: "markets", snap: null, t0: 0, region: "Stocks", memeSort: "backers", mode: store.get("grid.mode", "demo"), cfg: {}, sheet: null, toastTimer: null, busy: false, lastPhaseKey: "" };
-  try { S.cfg = JSON.parse(store.get("grid.cfg", "{}")) || {}; } catch (_) { S.cfg = {}; }
+  // Defaults: the Base Sepolia deployment, so a visitor can switch to Testnet without pasting addresses. A saved Config overrides them.
+  const DEFAULT_CFG = { pool: "0xFc53F0e6D3755a4Ca79aB0870E3d6f26B07f25bd", board: "0x28ce3736aC63ED44841285066FbE20018025cf1D", factory: "0xBd71C453C5b5a9E15411B29d2498DA119cEC2033", usdc: "0xDCa2131155578fcaFd85c89C7524c9Df96214bED", builderCode: "bc_ua4wt0vl" };
+  try { S.cfg = Object.assign({}, DEFAULT_CFG, JSON.parse(store.get("grid.cfg", "{}")) || {}); } catch (_) { S.cfg = Object.assign({}, DEFAULT_CFG); }
   const demo = window.GridDemo.create();
   let B = demo;
 
